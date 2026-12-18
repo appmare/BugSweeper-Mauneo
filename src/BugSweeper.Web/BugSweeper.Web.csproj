@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\BugSweeper\BugSweeper.csproj" />
-    <PackageReference Include="AppMare.MauiWeb" Version="1.0.5" />
+    <PackageReference Include="AppMare.MauiWeb" Version="1.0.7" />
   </ItemGroup>
 
   <ItemGroup>
