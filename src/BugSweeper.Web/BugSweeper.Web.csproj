@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\BugSweeper\BugSweeper.csproj" />
-    <PackageReference Include="AppMare.MauiWeb" Version="1.0.9" />
+    <PackageReference Include="AppMare.Mauneo" Version="1.1.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -22,8 +22,8 @@
     <TrimmerRootAssembly Include="Microsoft.Maui.Controls" />
     <TrimmerRootAssembly Include="Microsoft.Maui.Controls.Xaml" />
     <TrimmerRootAssembly Include="Microsoft.Maui" />
-    <TrimmerRootAssembly Include="MauiWeb" />
-    <TrimmerRootAssembly Include="MauiWeb.Controls" />
+    <TrimmerRootAssembly Include="Mauneo" />
+    <TrimmerRootAssembly Include="Mauneo.Controls" />
     <TrimmerRootAssembly Include="BugSweeper" />
   </ItemGroup>
 

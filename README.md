@@ -1,16 +1,16 @@
-# BugSweeper, running in the browser with MauiWeb
+# BugSweeper, running in the browser with Mauneo
 
 [BugSweeper](https://github.com/dotnet/maui-samples/tree/main/10.0/Apps/BugSweeper) is the .NET MAUI
 Minesweeper-style sample from Microsoft (MIT). This repository is the same app, moved to
 **.NET 11 / .NET MAUI 11.0.0**, with one extra project that serves it as a website through
-[MauiWeb](https://mauiweb.appmare.com). The board, the tiles and the game logic are untouched: the browser gets
+[Mauneo](https://mauneo.appmare.com). The board, the tiles and the game logic are untouched: the browser gets
 real HTML rendered on the server, and every tap and double-tap runs the app's own C#.
 
 | Desktop width | Phone width |
 | --- | --- |
 | ![Board](docs/bugsweeper-start.png) | ![Phone](docs/bugsweeper-phone.png) |
 
-**Try it live:** https://live.mauiweb.appmare.com/bugsweeper (also in the [MauiWeb live gallery](https://mauiweb.appmare.com/gallery.html)'s Samples section).
+**Try it live:** https://live.mauiweb.appmare.com/bugsweeper (also in the [Mauneo live gallery](https://mauneo.appmare.com/gallery.html)'s Samples section).
 
 ## Run it
 
@@ -20,8 +20,8 @@ Requirements: the .NET 11 SDK and the .NET MAUI 11 workload (`dotnet workload in
 dotnet run --project src/BugSweeper.Web
 ```
 
-Open <http://localhost:5324>. MauiWeb is free on localhost, `.local`, `.test` and private hosts; a public
-domain needs a licence (see the [pricing](https://mauiweb.appmare.com)).
+Open <http://localhost:5324>. Mauneo is free on localhost, `.local`, `.test` and private hosts; a public
+domain needs a licence (see the [pricing](https://mauneo.appmare.com)).
 
 The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-android`, `net11.0-ios`,
 `net11.0-maccatalyst` (and Windows on Windows) as before.
@@ -35,11 +35,11 @@ The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-a
    can add its own setup. The phone heads call it with no argument, as before.
 4. **`src/BugSweeper/Tile.cs`** — the double-tap recognizer was compiled only for Android, iOS and Mac Catalyst;
    it is now compiled everywhere except Windows (which simulates the double tap itself), so it exists on the web.
-5. **`src/BugSweeper.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.MauiWeb` package and one
+5. **`src/BugSweeper.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one
    line in `Program.cs`:
 
    ```csharp
-   app.MapMauiWeb(() => MauiProgram.CreateMauiApp(b => b.UseMauiWeb()));
+   app.MapMauneo(() => MauiProgram.CreateMauiApp(b => b.UseMauneo()));
    ```
 
    plus an item group that copies the app's `Resources/` (fonts, images) next to the web host.
@@ -47,5 +47,5 @@ The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-a
 ## Licence
 
 The sample is MIT, © Microsoft (see [LICENSE](LICENSE)); the original readme is kept as
-[README.upstream.md](README.upstream.md). The web host project added here is MIT too. MauiWeb itself is a
+[README.upstream.md](README.upstream.md). The web host project added here is MIT too. Mauneo itself is a
 commercial package by [AppMare](https://appmare.com), free for local development.

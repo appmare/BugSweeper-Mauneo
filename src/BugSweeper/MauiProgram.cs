@@ -4,7 +4,7 @@ namespace BugSweeper
 {
     public static class MauiProgram
     {
-        /// <param name="platform">Extra setup from the host that creates the app (the MauiWeb web host passes UseMauiWeb).</param>
+        /// <param name="platform">Extra setup from the host that creates the app (the Mauneo web host passes UseMauneo).</param>
 	public static MauiApp CreateMauiApp(Action<MauiAppBuilder>? platform = null)
         {
             var builder = MauiApp.CreateBuilder();

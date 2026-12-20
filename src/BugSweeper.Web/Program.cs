@@ -1,11 +1,11 @@
 using BugSweeper;
-using MauiWeb.Hosting;
+using Mauneo.Hosting;
 
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-// The same MAUI app as the phone heads, served as a website by MauiWeb.
-app.MapMauiWeb(() => MauiProgram.CreateMauiApp(b => b.UseMauiWeb()), options =>
+// The same MAUI app as the phone heads, served as a website by Mauneo.
+app.MapMauneo(() => MauiProgram.CreateMauiApp(b => b.UseMauneo()), options =>
 {
     options.Title = "BugSweeper";
 });
