@@ -35,7 +35,7 @@ The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-a
    can add its own setup. The phone heads call it with no argument, as before.
 4. **`src/BugSweeper/Tile.cs`** — the double-tap recognizer was compiled only for Android, iOS and Mac Catalyst;
    it is now compiled everywhere except Windows (which simulates the double tap itself), so it exists on the web.
-5. **`src/BugSweeper.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one
+5. **`src/BugSweeper.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and one
    line in `Program.cs`:
 
    ```csharp
