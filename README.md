@@ -3,14 +3,14 @@
 [BugSweeper](https://github.com/dotnet/maui-samples/tree/main/10.0/Apps/BugSweeper) is the .NET MAUI
 Minesweeper-style sample from Microsoft (MIT). This repository is the same app, moved to
 **.NET 11 / .NET MAUI 11.0.0**, with one extra project that serves it as a website through
-[Mauneo](https://mauneo.appmare.com). The board, the tiles and the game logic are untouched: the browser gets
+[Mauneo](https://mauneo.com). The board, the tiles and the game logic are untouched: the browser gets
 real HTML rendered on the server, and every tap and double-tap runs the app's own C#.
 
 | Desktop width | Phone width |
 | --- | --- |
 | ![Board](docs/bugsweeper-start.png) | ![Phone](docs/bugsweeper-phone.png) |
 
-**Try it live:** https://live.mauiweb.appmare.com/bugsweeper (also in the [Mauneo live gallery](https://mauneo.appmare.com/gallery.html)'s Samples section).
+**Try it live:** https://live.mauiweb.appmare.com/bugsweeper (also in the [Mauneo live gallery](https://mauneo.com/gallery.html)'s Samples section).
 
 ## Run it
 
@@ -21,7 +21,7 @@ dotnet run --project src/BugSweeper.Web
 ```
 
 Open <http://localhost:5324>. Mauneo is free on localhost, `.local`, `.test` and private hosts; a public
-domain needs a licence (see the [pricing](https://mauneo.appmare.com)).
+domain needs a licence (see the [pricing](https://mauneo.com)).
 
 The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-android`, `net11.0-ios`,
 `net11.0-maccatalyst` (and Windows on Windows) as before.
