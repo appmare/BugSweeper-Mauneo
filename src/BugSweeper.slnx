@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="BugSweeper.Browser/BugSweeper.Browser.csproj" />
   <Project Path="BugSweeper.Web/BugSweeper.Web.csproj" />
+  <Project Path="BugSweeper/BugSweeper.csproj" />
 </Solution>

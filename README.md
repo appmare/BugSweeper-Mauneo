@@ -26,6 +26,21 @@ domain needs a licence (see the [pricing](https://mauneo.com)).
 The phone and desktop heads are still there: `src/BugSweeper` targets `net11.0-android`, `net11.0-ios`,
 `net11.0-maccatalyst` (and Windows on Windows) as before.
 
+### In the browser, with no server (preview)
+
+`src/BugSweeper.Browser` publishes the same app as plain web files: its C# becomes JavaScript and runs in the visitor's
+browser. It is one project file; the app itself has no change for it. You also need [Node.js](https://nodejs.org) 22 or
+later, on the computer that builds.
+
+```bash
+cd src/BugSweeper.Browser
+dotnet run                  # http://localhost:5290
+dotnet publish -c Release   # the site: bin/Release/net11.0/publish/wwwroot
+```
+
+It uses [AppMare.Mauneo.Maui.Browser](https://www.nuget.org/packages/AppMare.Mauneo.Maui.Browser) 1.4.2-preview.3. Which of the two
+to choose: [Mauneo's documentation](https://mauneo.com/docs.html#browser).
+
 ## What changed from the original
 
 1. **`Directory.Build.props`** — `MauiVersion` 10.0.60 → 11.0.0, `DotNetVersion` 10.0.7 → 11.0.0.
