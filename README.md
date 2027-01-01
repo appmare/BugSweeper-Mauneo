@@ -59,6 +59,10 @@ to choose: [Mauneo's documentation](https://mauneo.com/docs.html#browser).
 
    plus an item group that copies the app's `Resources/` (fonts, images) next to the web host.
 
+## More samples
+
+All the samples, questions and bug reports are in [Mauneo: web support for .NET MAUI](https://github.com/appmare/Mauneo-Maui-Web).
+
 ## Licence
 
 The sample is MIT, © Microsoft (see [LICENSE](LICENSE)); the original readme is kept as
